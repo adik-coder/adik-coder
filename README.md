@@ -6,7 +6,7 @@ Software Developer specializing in AI-assisted development, Microsoft Flight Sim
 
 # Featured Projects
 
-## 🏓 ETTStats
+## <img src="images/banners/ettstats.svg" width="100%" alt="🏓 ETTStats">
 
 Data analytics platform for Eleven Table Tennis VR.
 
@@ -16,7 +16,7 @@ The application collects player data, maintains historical records and generates
 
 ---
 
-## ✈ Kapnoflyer
+## <img src="images/banners/kapnoflyer.svg" width="100%" alt="✈ Kapnoflyer">
 
 Aircraft Explorer for Microsoft Flight Simulator.
 
@@ -26,7 +26,7 @@ A searchable web application presenting the complete stock aircraft fleet with t
 
 ---
 
-## 🎬 KapnoWatch
+## <img src="images/banners/kapnowatch.svg" width="100%" alt="🎬 KapnoWatch">
 
 **"What are we watching tonight?"** KapnoWatch answers that by bringing platform charts, new releases and your own watch lists together in one place.
 
@@ -73,7 +73,7 @@ KapnoWatch runs in the browser, on desktop and on mobile, where you can install 
 
 ---
 
-## 🎵 Kapnopedia
+## <img src="images/banners/kapnopedia.svg" width="100%" alt="🎵 Kapnopedia">
 
 **Who is the biggest name in a genre, or on a festival line-up?** Kapnopedia turns a catalog of over 9,600 artists into lists you can build and rank in a few clicks.
 
@@ -98,7 +98,7 @@ The page address keeps your filters and sorting, so you can bookmark or share an
 
 ---
 
-## 🎮 MSFS Cockpit Solutions
+## <img src="images/banners/msfs-cockpit-solutions.svg" width="100%" alt="🎮 MSFS Cockpit Solutions">
 
 Design and development of advanced cockpit solutions for Microsoft Flight Simulator.
 
@@ -128,7 +128,7 @@ Aircraft I have investigated and developed profiles for:
 
 # More Applications
 
-## ❤️ KapnoHealth
+## <img src="images/banners/kapnohealth.svg" width="100%" alt="❤️ KapnoHealth">
 
 <a href="images/kapnohealth.webp"><img src="images/kapnohealth.webp" width="160" alt="KapnoHealth logo"></a>
 
@@ -157,7 +157,7 @@ The dashboard is built with **Next.js**, **React**, **TypeScript**, **Tailwind C
 
 ---
 
-## 💬 KapnoSub Toolbox
+## <img src="images/banners/kapnosub-toolbox.svg" width="100%" alt="💬 KapnoSub Toolbox">
 
 **Romanian subtitles for your whole media library, without the manual hunt.** KapnoSub Toolbox finds the movies and episodes in a Jellyfin library that have no Romanian subtitle, fetches one and repairs the ones that are broken.
 
@@ -183,7 +183,7 @@ A local web app written in **Python** using only the standard library, with a pl
 
 ---
 
-## 📡 KapnoNET
+## <img src="images/banners/kapnonet.svg" width="100%" alt="📡 KapnoNET">
 
 <a href="images/kapnonet.webp"><img src="images/kapnonet.webp" width="420" alt="KapnoNET device inventory with online status, filters and a table of network and smart-home devices"></a>
 
@@ -216,7 +216,7 @@ A lightweight **Python** service with its own HTTP server and a **SQLite** datab
 
 ---
 
-## 🖥️ KapnoPanel
+## <img src="images/banners/kapnopanel.svg" width="100%" alt="🖥️ KapnoPanel">
 
 <a href="images/kapnopanel.webp"><img src="images/kapnopanel.webp" width="420" alt="KapnoPanel dashboard with analog gauges for CPU, RAM, temperature and disks, process lists and service controls"></a>
 
@@ -242,7 +242,7 @@ A **Python** web server with no third-party packages reads live data directly fr
 
 ---
 
-## 🎧 Spotify Companion
+## <img src="images/banners/spotify-companion.svg" width="100%" alt="🎧 Spotify Companion">
 
 <a href="images/spotify-companion.png"><img src="images/spotify-companion.png" width="420" alt="Spotify Companion showing the playlist, artist, song title, release year, album, next song, active device and album art"></a>
 
@@ -272,7 +272,7 @@ A native Windows app written in **C#** with **.NET 8** and **WPF**. It reads pla
 
 ---
 
-## 📊 Spotify Analytics Hub
+## <img src="images/banners/spotify-analytics-hub.svg" width="100%" alt="📊 Spotify Analytics Hub">
 
 **Turn charts and artist lists into Spotify playlists.** I built this tool to create playlists from two kinds of sources: the relevant artists in a genre, and outside lists such as the Billboard charts. Analytics for my own account came along as a secondary feature.
 
