@@ -190,11 +190,29 @@ A native Windows app written in **C#** with **.NET 8** and **WPF**. It reads pla
 
 ## 📊 Spotify Analytics Hub
 
-Personal Spotify reports and chart tools.
+**Turn charts and artist lists into Spotify playlists.** I built this tool to create playlists from two kinds of sources: the relevant artists in a genre, and outside lists such as the Billboard charts. Analytics for my own account came along as a secondary feature.
 
-A web app for Top Tracks, Top Artists, genre reports, Billboard extracts and listening history imported from Spotify’s extended streaming export. Reports can be saved locally, exported, or turned into a playlist.
+### Where your playlists can start
 
-🌐 [https://ettstats.eu/spotify/](https://ettstats.eu/spotify/)
+- **By genre:** popular artists, or the popular and recent tracks in the genre you type.
+- **Billboard:** weekly and year-end charts, fetched for you.
+- **Pasted charts:** paste several weeks of "Song — Artist" lines and get them ranked by chart strength and popularity.
+- **Other services:** import a playlist from Apple Music or YouTube Music.
+- **One artist:** search for an artist and explore their profile.
+
+The app finds the music on Spotify, and one click turns a report into a playlist in your account. Reports can also be saved or exported as CSV or JSON.
+
+### Playlist Hub
+
+Collect public Spotify playlists into your own lists by share link, then search them and sort them by saves, number of tracks, artist diversity or the owner's followers.
+
+### Your own listening
+
+Top tracks, artists and albums, liked songs, saved albums and recently played. Import Spotify's extended streaming history to get real play counts.
+
+### Under the hood
+
+A web app written in **JavaScript**, **HTML** and **CSS**, with a small **PHP** service that fetches outside sources and stores saved reports. It works with the **Spotify Web API** and signs in with OAuth with PKCE, using your own Spotify Client ID.
 
 ---
 
