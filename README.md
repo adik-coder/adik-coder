@@ -24,7 +24,7 @@ Aircraft Explorer for Microsoft Flight Simulator.
 
 A searchable web application presenting the complete stock aircraft fleet with technical information, screenshots and structured data.
 
-🌐 https://kapnoflyer.eu
+🌐 [https://kapnoflyer.eu](https://kapnoflyer.eu)
 
 ---
 
@@ -62,7 +62,7 @@ Data analytics platform for Eleven Table Tennis VR.
 
 The application collects player data, maintains historical records and generates statistics, rankings and visualizations that are not available in-game.
 
-🌐 https://ettstats.eu
+🌐 [https://ettstats.eu](https://ettstats.eu)
 
 ---
 
@@ -122,7 +122,7 @@ Personal Spotify reports and chart tools.
 
 A web app for Top Tracks, Top Artists, genre reports, Billboard extracts and listening history imported from Spotify’s extended streaming export. Reports can be saved locally, exported, or turned into a playlist.
 
-🌐 https://ettstats.eu/spotify/
+🌐 [https://ettstats.eu/spotify/](https://ettstats.eu/spotify/)
 
 ---
 
