@@ -1,6 +1,6 @@
 # Adi Kapnobatai
 
-Software Developer specializing in AI-assisted development, Microsoft Flight Simulator solutions, and data-driven applications for media, health, home systems, and personal analytics.
+Software developer building web, desktop and Android apps with AI-assisted development. My projects turn scattered data into something clear and useful, from music, movies and table tennis statistics to health, home networks and flight simulation.
 
 ---
 
