@@ -75,22 +75,24 @@ KapnoWatch runs in the browser, on desktop and on mobile, where you can install 
 
 ## 🎵 Kapnopedia
 
-**"Who should I listen to next?"** Kapnopedia is a searchable catalog of over 9,600 artists, built from Wikipedia lists and festival line-ups and enriched with Spotify data.
+**Who is the biggest name in a genre, or on a festival line-up?** Kapnopedia turns a catalog of over 9,600 artists into lists you can build and rank in a few clicks.
 
-### Discover artists your way
+### Rank any list
 
-- Search by artist name, genre or city.
-- Combine genres, countries and debut years, or right-click to exclude what you don't want.
-- Browse 2026 festival line-ups and see who is playing.
-- Sort by Spotify followers or popularity.
+Sort any selection by **Spotify followers** or **Spotify popularity**, highest or lowest first: the whole catalog, a genre, a festival or your own mix of filters.
 
-### Get to know each artist
+### Build the list you want
 
-- Origin, years active, genres and key Spotify stats at a glance.
-- Open the discography, and the biography where available, without leaving the list.
-- Jump straight to Spotify, YouTube, social media, Wikipedia, Discogs and more.
+- **By festival:** see the artists on a 2026 line-up, such as Hellfest, Untold or Graspop, and find the headliners and the hidden gems.
+- **By genre:** from hip hop and punk rock to death metal and reggae, combined or excluded as you like.
+- Narrow it down by country and debut year.
 
-No account needed, and the page address keeps your filters, so you can bookmark or share a selection.
+### Everything one click away
+
+- Open an artist's discography without leaving the list.
+- Jump to Spotify, YouTube, Instagram, Facebook and other platforms.
+
+The page address keeps your filters and sorting, so you can bookmark or share any list.
 
 🌐 [https://ettstats.eu/kapnopedia/](https://ettstats.eu/kapnopedia/)
 
