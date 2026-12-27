@@ -168,9 +168,9 @@ GitHub
 
 # AI Development Stack
 
-Cursor / Grok Build
+Claude Code
 
-Claude
+Cursor / Grok Build
 
 GitHub Copilot
 
