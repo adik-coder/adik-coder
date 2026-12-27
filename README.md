@@ -6,6 +6,26 @@ Software Developer specializing in AI-assisted development, Microsoft Flight Sim
 
 # Featured Projects
 
+## 🏓 ETTStats
+
+Data analytics platform for Eleven Table Tennis VR.
+
+The application collects player data, maintains historical records and generates statistics, rankings and visualizations that are not available in-game.
+
+🌐 [https://ettstats.eu](https://ettstats.eu)
+
+---
+
+## ✈ Kapnoflyer
+
+Aircraft Explorer for Microsoft Flight Simulator.
+
+A searchable web application presenting the complete stock aircraft fleet with technical information, screenshots and structured data.
+
+🌐 [https://kapnoflyer.eu](https://kapnoflyer.eu)
+
+---
+
 ## 🎬 KapnoWatch
 
 Movie and series tracker that brings streaming charts, a personal Jellyfin library, and watch history into one place.
@@ -18,13 +38,11 @@ Built with Python, SQLite, TMDB, JustWatch and scheduled background jobs, with a
 
 ---
 
-## ✈ Kapnoflyer
+## 🎵 Kapnopedia
 
-Aircraft Explorer for Microsoft Flight Simulator.
+Music artist catalog.
 
-A searchable web application presenting the complete stock aircraft fleet with technical information, screenshots and structured data.
-
-🌐 [https://kapnoflyer.eu](https://kapnoflyer.eu)
+A searchable catalog of artists built from Wikipedia lists, enriched with Spotify data, and browsable by genre and country. The current interface is the MySQL-backed v2 UI.
 
 ---
 
@@ -53,16 +71,6 @@ Aircraft I have investigated and developed profiles for:
 - iniBuilds Airbus A330
 - Boeing 737 MAX
 - Cessna 208B Grand Caravan
-
----
-
-## 🏓 ETTStats
-
-Data analytics platform for Eleven Table Tennis VR.
-
-The application collects player data, maintains historical records and generates statistics, rankings and visualizations that are not available in-game.
-
-🌐 [https://ettstats.eu](https://ettstats.eu)
 
 ---
 
@@ -97,14 +105,6 @@ A dashboard for the home network: devices from AmpliFi, Home Assistant, Smart Li
 Retro industrial control panel for KAPNOSERVER.
 
 A system dashboard with analog-style gauges for CPU and memory, process lists, service status, and guarded power controls for shutdown and reboot. A later rewrite of the interface lives in KapnoPanel StudioAI.
-
----
-
-## 🎵 Kapnopedia
-
-Music artist catalog.
-
-A searchable catalog of artists built from Wikipedia lists, enriched with Spotify data, and browsable by genre and country. The current interface is the MySQL-backed v2 UI.
 
 ---
 
