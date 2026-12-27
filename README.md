@@ -130,6 +130,8 @@ Aircraft I have investigated and developed profiles for:
 
 ## ❤️ KapnoHealth
 
+<a href="images/kapnohealth.webp"><img src="images/kapnohealth.webp" width="160" alt="KapnoHealth logo"></a>
+
 **All your health data, side by side.** Watches, scales, blood pressure monitors and food trackers each keep their numbers in their own app. KapnoHealth brings them together in a web dashboard and an Android app.
 
 ### What you can follow
