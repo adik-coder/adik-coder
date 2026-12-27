@@ -8,9 +8,28 @@ Software Developer specializing in AI-assisted development, Microsoft Flight Sim
 
 ## <img src="images/banners/ettstats.svg" width="100%" alt="🏓 ETTStats">
 
-Data analytics platform for Eleven Table Tennis VR.
+**The story behind your rating.** ETTStats is a fan-made analytics site for **Eleven Table Tennis VR**. Search any player and go beyond the raw match list, with context and patterns you don't get in the game.
 
-The application collects player data, maintains historical records and generates statistics, rankings and visualizations that are not available in-game.
+### See a player at a glance
+
+- Current ELO, rank and trend, wins, losses, win rate and unique opponents.
+- ELO evolution chart, with details for each match.
+- Recent ranked and casual matches, summarized by day.
+
+### Meaningful insights
+
+- Signature victory, biggest comeback, longest match and most active day.
+- Rivalries: most played opponent, head-to-head history and top local rivals.
+
+### Share and explore
+
+Create a share card for a player, open the same profile on ElevenVR or 11'ClubHouse, and use the site in nine languages.
+
+### Under the hood
+
+Plain **HTML**, **CSS** and **JavaScript** with **Chart.js** for the charts, and a **PHP** backend that proxies the Eleven API and caches match history on the server.
+
+ETTStats is unofficial and not affiliated with the Eleven team.
 
 🌐 [https://ettstats.eu](https://ettstats.eu)
 
