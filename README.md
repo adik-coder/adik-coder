@@ -340,9 +340,9 @@ A web app written in **JavaScript**, **HTML** and **CSS**, with a small **PHP** 
 
 # Development Philosophy
 
-For me, AI doesn't replace software developers. It lets an enthusiast turn ideas into working applications.
+As a technology enthusiast, AI-powered development tools let me turn ideas into working applications.
 
-I use it as an engineering tool, while the decisions stay mine:
+The tools help with the building, while the decisions stay mine:
 
 - **Start from a real need:** every project solves something I wanted for myself.
 - **Stay in control:** I choose what gets built, how it behaves and when it's good enough.
