@@ -157,9 +157,9 @@ The dashboard is built with **Next.js**, **React**, **TypeScript**, **Tailwind C
 
 ---
 
-## 💬 KapnoMediaTool
+## 💬 KapnoSub Toolbox
 
-**Romanian subtitles for your whole media library, without the manual hunt.** KapnoMediaTool finds the movies and episodes in a Jellyfin library that have no Romanian subtitle, fetches one and repairs the ones that are broken.
+**Romanian subtitles for your whole media library, without the manual hunt.** KapnoSub Toolbox finds the movies and episodes in a Jellyfin library that have no Romanian subtitle, fetches one and repairs the ones that are broken.
 
 ### Find what is missing
 
