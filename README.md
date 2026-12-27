@@ -36,6 +36,8 @@ The private tracker keeps watchlists, favourites, recommendations and continue-w
 
 Built with Python, SQLite, TMDB, JustWatch and scheduled background jobs, with a Romanian interface designed to stay fast while data refreshes in the background.
 
+🌐 [https://csaf.go.ro/kapnowatch](https://csaf.go.ro/kapnowatch)
+
 ---
 
 ## 🎵 Kapnopedia
@@ -43,6 +45,8 @@ Built with Python, SQLite, TMDB, JustWatch and scheduled background jobs, with a
 Music artist catalog.
 
 A searchable catalog of artists built from Wikipedia lists, enriched with Spotify data, and browsable by genre and country. The current interface is the MySQL-backed v2 UI.
+
+🌐 [https://ettstats.eu/kapnopedia/](https://ettstats.eu/kapnopedia/)
 
 ---
 
