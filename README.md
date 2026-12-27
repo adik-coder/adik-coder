@@ -202,6 +202,10 @@ A native Windows app written in **C#** with **.NET 8** and **WPF**. It reads pla
 
 The app finds the music on Spotify, and one click turns a report into a playlist in your account. Reports can also be saved or exported as CSV or JSON.
 
+### Playlist Hub
+
+Collect public Spotify playlists into your own lists by share link, then search them and sort them by saves, number of tracks, artist diversity or the owner's followers.
+
 ### Your own listening
 
 Top tracks, artists and albums, liked songs, saved albums and recently played. Import Spotify's extended streaming history to get real play counts.
