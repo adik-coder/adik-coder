@@ -181,9 +181,25 @@ A lightweight **Python** service with its own HTTP server and a **SQLite** datab
 
 <a href="images/kapnopanel.webp"><img src="images/kapnopanel.webp" width="420" alt="KapnoPanel dashboard with analog gauges for CPU, RAM, temperature and disks, process lists and service controls"></a>
 
-Retro industrial control panel for KAPNOSERVER.
+**Your server's control room, styled like a vintage industrial panel.** KapnoPanel shows at a glance how a Linux server is doing and lets you act on it from the browser, with analog gauges, toggle switches and levers instead of charts and buttons.
 
-A system dashboard with analog-style gauges for CPU and memory, process lists, service status, and guarded power controls for shutdown and reboot. A later rewrite of the interface lives in KapnoPanel StudioAI.
+### See the server's health
+
+- Needle gauges for CPU and memory, a thermometer for processor temperature and one dial per disk for storage.
+- The applications using the most processor and memory, grouped by app rather than by process.
+- Live readings, refreshed about every second.
+
+### Control it
+
+- A card for each key service, with its status light, CPU and RAM use, an on/off switch and a restart lever.
+- Every action asks for confirmation and explains what will stop working.
+- Shutdown and reboot are tucked away behind the title plate and need a double confirmation.
+
+The interface is in Romanian, works on phones too, and only answers devices on the local network or VPN.
+
+### Under the hood
+
+A **Python** web server with no third-party packages reads live data directly from **Linux** and manages services through **systemd**. The panel is hand-built with **HTML**, **CSS**, **SVG** and **JavaScript**.
 
 ---
 
