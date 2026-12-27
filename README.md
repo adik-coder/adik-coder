@@ -162,22 +162,25 @@ A system dashboard with analog-style gauges for CPU and memory, process lists, s
 
 ## 🎧 Spotify Companion
 
-**"What year is this song from?"** Spotify Companion answers while the music plays. It is a desktop widget for Windows that shows when the current song first came out and which album it comes from.
+**An elegant desktop companion for the song you are listening to.** I wanted live information about what is playing on Spotify, above all the year the song came out, in an interface that looks good and is useful too.
 
-### The real release year, live
+### Your music at a glance
 
-Spotify often dates a song by a remaster, reissue or compilation. Spotify Companion compares **Spotify, MusicBrainz and Discogs** and shows the oldest release year it finds.
+- Title, artist, album and album art, with accent colours taken from the cover.
+- The name of the playlist you are playing from, and the device that is active on your Spotify account.
+- Play, pause, skip and seek, and see what plays next, even on shuffle.
+- Resize it from a thin strip to a larger panel, and keep it always on top.
 
-- The year and album appear next to the track, and update with every song.
+### What sets it apart: the release year
+
+Unlike players such as Spotify's own Miniplayer, Spotify Companion puts the year of the song front and centre, live, next to its album.
+
+### Where the year comes from
+
+Spotify often dates a song by a remaster, reissue or compilation, so the app compares **Spotify, MusicBrainz and Discogs** and shows the oldest release year it finds.
+
 - When the album you are playing is a later release, its year is shown separately.
 - Hover the album cover to compare what each of the three sources says.
-
-### Your player, at a glance
-
-- Album art, title and artist, with accent colours taken from the cover.
-- Play, pause, skip and seek without opening Spotify.
-- See what plays next, even on shuffle.
-- Resize it from a thin strip to a larger panel, and keep it always on top.
 
 ---
 
