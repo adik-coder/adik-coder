@@ -34,7 +34,7 @@ KapnoWatch is the project I care about most.
 
 ### Find where to watch any movie or show
 
-Start typing a title and live search suggests matches as you go. Open it and you see right away which streaming platforms have it.
+Start typing a title and live search suggests matches as you go. Open it and you see right away which streaming platforms have it. Click a platform's logo to jump straight to that title there: in the platform's app on your phone or TV, or on its website on a computer.
 
 ### What's popular right now
 
