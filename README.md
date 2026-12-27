@@ -157,11 +157,29 @@ The dashboard is built with **Next.js**, **React**, **TypeScript**, **Tailwind C
 
 ---
 
-## 💬 KapnoMediaTool
+## 💬 KapnoSub Toolbox
 
-Romanian subtitle toolkit for a Jellyfin library.
+**Romanian subtitles for your whole media library, without the manual hunt.** KapnoSub Toolbox finds the movies and episodes in a Jellyfin library that have no Romanian subtitle, fetches one and repairs the ones that are broken.
 
-A local web app that finds movies and episodes missing Romanian subtitles, downloads a matching file from OpenSubtitles, and repairs `.srt` files: encoding, missing diacritics, and timing. Original video files stay untouched, and subtitle edits are backed up before they change.
+### Find what is missing
+
+- Scans your folders and lists everything without a Romanian subtitle, either as a file or embedded in the video.
+- Searches OpenSubtitles and downloads the match, keeping an eye on your daily quota.
+- Spots titles that have the same language twice, embedded and as a separate file.
+
+### Fix what is broken
+
+- **Encoding:** turns garbled characters into proper UTF-8.
+- **Diacritics:** adds the missing ă, â, î, ș and ț, with a preview you can correct.
+- **Timing:** shifts or stretches subtitles that run early or late.
+
+### Your files stay safe
+
+Video files are never modified, and every subtitle is backed up before it changes.
+
+### Under the hood
+
+A local web app written in **Python** using only the standard library, with a plain **HTML**, **CSS** and **JavaScript** interface that can be installed on a phone. It uses **ffprobe** to inspect video files and the **OpenSubtitles API** for downloads, and is covered by automated tests.
 
 ---
 
