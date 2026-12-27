@@ -146,6 +146,8 @@ A local web app that finds movies and episodes missing Romanian subtitles, downl
 
 ## 📡 KapnoNET
 
+<a href="images/kapnonet.webp"><img src="images/kapnonet.webp" width="420" alt="KapnoNET device inventory with online status, filters and a table of network and smart-home devices"></a>
+
 Unified LAN and smart-home inventory.
 
 A dashboard for the home network: devices from AmpliFi, Home Assistant, Smart Life, IKEA and Somfy, with online status, unidentified devices, filters, and event history. Useful when the same device appears in more than one ecosystem.
