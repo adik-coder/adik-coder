@@ -148,9 +148,32 @@ A local web app that finds movies and episodes missing Romanian subtitles, downl
 
 <a href="images/kapnonet.webp"><img src="images/kapnonet.webp" width="420" alt="KapnoNET device inventory with online status, filters and a table of network and smart-home devices"></a>
 
-Unified LAN and smart-home inventory.
+**Every device in the house, in one list.** A router knows addresses, smart-home apps know their own gadgets, and the same plug shows up under a different name in each. KapnoNET brings them together into a single inventory of the home network and smart home.
 
-A dashboard for the home network: devices from AmpliFi, Home Assistant, Smart Life, IKEA and Somfy, with online status, unidentified devices, filters, and event history. Useful when the same device appears in more than one ecosystem.
+### The whole house at a glance
+
+- Who is online, who is offline and which devices are still unidentified.
+- For each device: name, type, brand, model, IP, room and when it was last seen.
+- How it is connected: Wi-Fi band and signal strength, Ethernet or a smart-home hub.
+- Battery level for battery-powered devices, and the ecosystems each device belongs to.
+
+### Find and organise
+
+- Search by name, IP or MAC, and filter by brand, source, connection, type or room.
+- Give devices your own names, rooms and notes, or ignore the ones you don't care about.
+- Mark a device as critical to be alerted when it goes offline.
+
+### See what changed
+
+An event history shows devices joining, leaving and appearing for the first time, so a new or unexpected one is easy to spot. Scanning runs automatically or on demand.
+
+### Where the data comes from
+
+The router and the local network show what is connected. **Home Assistant** adds rooms and smart-home devices, including Smart Life (Tuya), IKEA, Somfy and Google Home. IEEE vendor data helps identify unknown hardware.
+
+### Under the hood
+
+A lightweight **Python** service with its own HTTP server and a **SQLite** database, running as a background service. The interface is plain **HTML**, **CSS** and **JavaScript**, with a layout adapted for phones. It reads Home Assistant over its **REST** and **WebSocket** APIs.
 
 ---
 
