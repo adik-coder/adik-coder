@@ -32,6 +32,10 @@ KapnoWatch is the project I care about most.
 
 **"What are we watching tonight?"** KapnoWatch answers that by bringing platform charts, new releases and your own watch lists together in one place.
 
+### Find where to watch any movie or show
+
+Start typing a title and live search suggests matches as you go. Open it and you see right away which streaming platforms have it.
+
 ### What's popular right now
 
 - Today's Top 10 movies and TV shows in Romania from Netflix, Max, Prime Video, Disney+, SkyShowtime and Apple TV+.
@@ -42,11 +46,11 @@ KapnoWatch is the project I care about most.
 
 - Filter by genre (including the genres you want to leave out) and by release year.
 - Sort alphabetically, by year, by IMDb rating or by **K Factor**, the app's own score.
-- Search for any movie, show or actor, with suggestions as you type.
+- Live search works for actors too.
 
 ### Everything about a title
 
-- Where to watch it, its ratings and awards, and who stars in it.
+- Its ratings and awards, and who stars in it.
 - Similar titles.
 - From an actor's page you get their filmography.
 
