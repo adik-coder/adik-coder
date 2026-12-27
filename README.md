@@ -348,33 +348,13 @@ I use AI as an engineering tool to accelerate development while keeping software
 
 # Technologies
 
-Python
+**Languages:** Python · JavaScript · TypeScript · PHP · C# · Kotlin · HTML · CSS
 
-JavaScript
+**Frameworks and platforms:** Next.js · React · Tailwind CSS · .NET (WPF) · Android (Jetpack Compose)
 
-TypeScript
+**Data and integrations:** SQLite · MySQL · REST APIs · WebSockets · Chart.js · Recharts · Home Assistant
 
-HTML
-
-CSS
-
-SQLite
-
-MySQL
-
-REST APIs
-
-WebSockets
-
-Next.js
-
-C#
-
-Android
-
-Git
-
-GitHub
+**Tools:** Git · GitHub
 
 ---
 
