@@ -154,6 +154,8 @@ A dashboard for the home network: devices from AmpliFi, Home Assistant, Smart Li
 
 ## 🖥️ KapnoPanel
 
+![KapnoPanel dashboard with analog gauges for CPU, RAM, temperature and disks, process lists and service controls](images/kapnopanel.webp)
+
 Retro industrial control panel for KAPNOSERVER.
 
 A system dashboard with analog-style gauges for CPU and memory, process lists, service status, and guarded power controls for shutdown and reboot. A later rewrite of the interface lives in KapnoPanel StudioAI.
