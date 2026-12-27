@@ -28,8 +28,6 @@ A searchable web application presenting the complete stock aircraft fleet with t
 
 ## 🎬 KapnoWatch
 
-KapnoWatch is the project I care about most.
-
 **"What are we watching tonight?"** KapnoWatch answers that by bringing platform charts, new releases and your own watch lists together in one place.
 
 ### Find where to watch any movie or show
