@@ -363,17 +363,9 @@ The tools help with the building, while the decisions stay mine:
 
 ---
 
-# AI Development Stack
+# AI Tools I Use
 
-Claude Code
-
-Cursor / Grok Build
-
-GitHub Copilot
-
-Google AI Studio / Antigravity
-
-ChatGPT / Codex
+Claude Code · Cursor / Grok Build · Google AI Studio / Antigravity
 
 ---
 
