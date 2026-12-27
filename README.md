@@ -75,9 +75,24 @@ KapnoWatch runs in the browser, on desktop and on mobile, where you can install 
 
 ## 🎵 Kapnopedia
 
-Music artist catalog.
+**Who is the biggest name in a genre, or on a festival line-up?** Kapnopedia turns a catalog of over 9,600 artists into lists you can build and rank in a few clicks.
 
-A searchable catalog of artists built from Wikipedia lists, enriched with Spotify data, and browsable by genre and country. The current interface is the MySQL-backed v2 UI.
+### Rank any list
+
+Sort any selection by **Spotify followers** or **Spotify popularity**, highest or lowest first: the whole catalog, a genre, a festival or your own mix of filters.
+
+### Build the list you want
+
+- **By festival:** see the artists on a 2026 line-up, such as Hellfest, Untold or Graspop, and find the headliners and the hidden gems.
+- **By genre:** from hip hop and punk rock to death metal and reggae, combined or excluded as you like.
+- Narrow it down by country and debut year.
+
+### Everything one click away
+
+- Open an artist's discography without leaving the list.
+- Jump to Spotify, YouTube, Instagram, Facebook and other platforms.
+
+The page address keeps your filters and sorting, so you can bookmark or share any list.
 
 🌐 [https://ettstats.eu/kapnopedia/](https://ettstats.eu/kapnopedia/)
 
