@@ -168,17 +168,15 @@ GitHub
 
 # AI Development Stack
 
-Cursor
+Claude Code
 
-Claude
-
-ChatGPT
-
-Codex
+Cursor / Grok Build
 
 GitHub Copilot
 
-Google AI Studio
+Google AI Studio / Antigravity
+
+ChatGPT / Codex
 
 ---
 
