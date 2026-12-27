@@ -28,13 +28,44 @@ A searchable web application presenting the complete stock aircraft fleet with t
 
 ## 🎬 KapnoWatch
 
-Movie and series tracker that brings streaming charts, a personal Jellyfin library, and watch history into one place.
+KapnoWatch is the project I care about most.
 
-KapnoWatch is the project I care about most. It collects daily Top 10 lists from Netflix, Max, Prime Video, Disney+, Apple TV+ and SkyShowtime, then places those titles next to what is already in the Jellyfin library. Each movie or series has a detail page with cast, ratings, awards and platform availability. A personal K Factor ranks titles by chart position, year, IMDb score and how recently they appeared.
+**"What are we watching tonight?"** KapnoWatch answers that by bringing platform charts, new releases and your own watch lists together in one place.
 
-The private tracker keeps watchlists, favourites, recommendations and continue-watching. Series progress is followed season by season, so a show stays in Continue Watching until every aired season is marked as seen. Visitors can browse the public charts; the personal lists stay behind a login.
+### What's popular right now
 
-Built with Python, SQLite, TMDB, JustWatch and scheduled background jobs, with a Romanian interface designed to stay fast while data refreshes in the background.
+- Today's Top 10 movies and TV shows in Romania from Netflix, Max, Prime Video, Disney+, SkyShowtime and Apple TV+.
+- Hide the platforms you don't care about.
+- A separate page with what's new on FileList over the last 7 or 90 days.
+
+### Choose more easily
+
+- Filter by genre (including the genres you want to leave out) and by release year.
+- Sort alphabetically, by year, by IMDb rating or by **K Factor**, the app's own score.
+- Search for any movie, show or actor, with suggestions as you type.
+
+### Everything about a title
+
+- Where to watch it, its ratings and awards, and who stars in it.
+- Similar titles.
+- From an actor's page you get their filmography.
+
+### Your personal corner
+
+Available after signing in:
+
+- Your own lists: what you want to watch, what you've seen and what you liked.
+- For TV shows, mark the seasons you've watched.
+- Recommendations, filterable by the platform they're available on.
+- Favorites, one click away.
+
+### Your home library
+
+- See what you already have on your Jellyfin server.
+
+### Everywhere you are
+
+KapnoWatch runs in the browser, on desktop and on mobile, where you can install it as an app. The interface is in Romanian. Without an account you see the public version, without personal lists and recommendations.
 
 🌐 [https://csaf.go.ro/kapnowatch](https://csaf.go.ro/kapnowatch)
 
