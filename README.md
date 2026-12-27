@@ -1,6 +1,11 @@
 # Adi Kapnobatai
 
-Software developer building web, desktop and Android apps with AI-assisted development. My projects turn scattered data into something clear and useful, from music, movies and table tennis statistics to health, home networks and flight simulation.
+Software developer building web, desktop and Android applications with AI-assisted development, in **Python**, **JavaScript/TypeScript**, **PHP**, **C# (.NET)** and **Kotlin**.
+
+- **Data and analytics:** collecting data from REST APIs and local sources, merging, deduplicating and caching it, then turning it into statistics, charts and searchable databases.
+- **Media and health:** music and movie catalogs, subtitle processing and personal health metrics.
+- **Monitoring and automation:** dashboards for servers, local networks and Home Assistant devices.
+- **Flight simulation:** an aircraft reference web app and, separately, cockpit hardware integration for Stream Deck (PilotsDeck) and SPAD.neXt, including research into undocumented LVars, BVars and events.
 
 ---
 
