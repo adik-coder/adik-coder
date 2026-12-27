@@ -169,11 +169,11 @@ An event history shows devices joining, leaving and appearing for the first time
 
 ### Where the data comes from
 
-The **AmpliFi** router and the Linux server's network neighbours show what is on the LAN. **Home Assistant** adds rooms and smart-home devices, including Smart Life (Tuya), IKEA, Somfy and Google Home. IEEE vendor data helps identify unknown hardware.
+The router and the local network show what is connected. **Home Assistant** adds rooms and smart-home devices, including Smart Life (Tuya), IKEA, Somfy and Google Home. IEEE vendor data helps identify unknown hardware.
 
 ### Under the hood
 
-A lightweight **Python** service with its own HTTP server and a **SQLite** database, running on a Linux home server under **systemd**. The interface is plain **HTML**, **CSS** and **JavaScript**, with a layout adapted for phones. It reads Home Assistant over its **REST** and **WebSocket** APIs.
+A lightweight **Python** service with its own HTTP server and a **SQLite** database, running as a background service. The interface is plain **HTML**, **CSS** and **JavaScript**, with a layout adapted for phones. It reads Home Assistant over its **REST** and **WebSocket** APIs.
 
 ---
 
