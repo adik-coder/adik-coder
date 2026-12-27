@@ -205,6 +205,8 @@ A **Python** web server with no third-party packages reads live data directly fr
 
 ## 🎧 Spotify Companion
 
+<a href="images/spotify-companion.png"><img src="images/spotify-companion.png" width="420" alt="Spotify Companion showing the playlist, artist, song title, release year, album, next song, active device and album art"></a>
+
 **An elegant desktop companion for the song you are listening to.** I wanted live information about what is playing on Spotify, above all the year the song came out, in an interface that looks good and is useful too.
 
 ### Your music at a glance
