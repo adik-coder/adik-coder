@@ -214,8 +214,6 @@ Top tracks, artists and albums, liked songs, saved albums and recently played. I
 
 A web app written in **JavaScript**, **HTML** and **CSS**, with a small **PHP** service that fetches outside sources and stores saved reports. It works with the **Spotify Web API** and signs in with OAuth with PKCE, using your own Spotify Client ID.
 
-🌐 [https://ettstats.eu/spotify/](https://ettstats.eu/spotify/)
-
 ---
 
 # Development Philosophy
