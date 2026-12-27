@@ -182,6 +182,10 @@ Spotify often dates a song by a remaster, reissue or compilation, so the app com
 - When the album you are playing is a later release, its year is shown separately.
 - Hover the album cover to compare what each of the three sources says.
 
+### Under the hood
+
+A native Windows app written in **C#** with **.NET 8** and **WPF**. It reads playback through the **Spotify Web API** and looks up release years with the **MusicBrainz** and **Discogs** APIs. Sign-in uses OAuth with PKCE, and the refresh token is stored encrypted with Windows DPAPI.
+
 ---
 
 ## 📊 Spotify Analytics Hub
