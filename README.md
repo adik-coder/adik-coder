@@ -1,6 +1,6 @@
 # Adi Kapnobatai
 
-Software developer building web, desktop and Android applications with AI-assisted development, in **Python**, **JavaScript/TypeScript**, **PHP**, **C# (.NET)** and **Kotlin**.
+Tech enthusiast building web, desktop and Android applications as personal projects, with AI-assisted development, in **Python**, **JavaScript/TypeScript**, **PHP**, **C# (.NET)** and **Kotlin**.
 
 - **Data and analytics:** collecting data from REST APIs and local sources, merging, deduplicating and caching it, then turning it into statistics, charts and searchable databases.
 - **Media and health:** music and movie catalogs, subtitle processing and personal health metrics.
