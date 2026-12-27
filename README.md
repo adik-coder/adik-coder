@@ -18,9 +18,23 @@ The application collects player data, maintains historical records and generates
 
 ## <img src="images/banners/kapnoflyer.svg" width="100%" alt="✈ Kapnoflyer">
 
-Aircraft Explorer for Microsoft Flight Simulator.
+**Pick your next aircraft without digging through the hangar.** Kapnoflyer is a visual reference for the aircraft of Microsoft Flight Simulator 2024 and 2020: more than 130 planes for MSFS 2024 and over 60 for MSFS 2020, in one searchable list.
 
-A searchable web application presenting the complete stock aircraft fleet with technical information, screenshots and structured data.
+### Find the right plane
+
+- Search by aircraft, type or engine.
+- For MSFS 2024, filter by type, specialisation and edition, or by the kind of career mission you want to fly.
+- Sort the list and switch between metric and imperial units.
+
+### Know it before you fly it
+
+- Take-off, stall, landing and cruise speeds, plus performance and dimension data where available.
+- Cockpit and exterior photo galleries.
+- One click to Wikipedia, SKYbrary or DOC 8643 for further reading.
+
+### Under the hood
+
+A fast static website built with plain **HTML**, **CSS** and **JavaScript**, without frameworks or a build step. **Python** tools maintain the aircraft database, including a sync with **EUROCONTROL** performance data.
 
 🌐 [https://kapnoflyer.eu](https://kapnoflyer.eu)
 
