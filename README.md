@@ -130,9 +130,28 @@ Aircraft I have investigated and developed profiles for:
 
 ## ❤️ KapnoHealth
 
-Health dashboard and Android companion.
+**All your health data, side by side.** Watches, scales, blood pressure monitors and food trackers each keep their numbers in their own app. KapnoHealth brings them together in a web dashboard and an Android app.
 
-A Next.js dashboard for personal health metrics, with Google Health data and a local Health Connect bridge. KapnoHealth Mobile reads Health Connect on the phone and serves those records to the dashboard over the local network.
+### What you can follow
+
+- Steps and activities, with workout details and heart-rate zones.
+- Sleep, broken down into deep, REM and light stages.
+- Weight and body composition, blood pressure, resting heart rate, heart-rate variability and respiration.
+- Energy burned and nutrition, including macros and meals.
+
+### How it helps
+
+- One overview with the latest values, then a detailed page with charts and history for each metric.
+- Compare periods from a week to a year.
+- When several sources report the same thing, the app picks by priority, so records aren't counted twice.
+
+### Where the data comes from
+
+**Health Connect** on the phone, the **Google Health API** and exported health files. The Android app shows the data on its own and can also send it to the web dashboard over the local network.
+
+### Under the hood
+
+The dashboard is built with **Next.js**, **React**, **TypeScript**, **Tailwind CSS** and **Recharts**. The Android app is native, written in **Kotlin** with **Jetpack Compose**.
 
 ---
 
