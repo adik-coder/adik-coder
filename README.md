@@ -195,7 +195,7 @@ A lightweight **Python** service with its own HTTP server and a **SQLite** datab
 - Every action asks for confirmation and explains what will stop working.
 - Shutdown and reboot are tucked away behind the title plate and need a double confirmation.
 
-The interface is in Romanian, works on phones too, and only answers devices on the local network or VPN.
+It works on phones too, and only answers devices on the local network or VPN.
 
 ### Under the hood
 
