@@ -107,6 +107,10 @@ Available after signing in:
 
 KapnoWatch runs in the browser, on desktop and on mobile, where you can install it as an app. The interface is in Romanian. Without an account you see the public version, without personal lists and recommendations.
 
+### Under the hood
+
+A **Python** web app built with **FastAPI**, **Jinja2** templates and **SQLite**, installable on a phone as a progressive web app. It combines data from **TMDB**, **JustWatch**, **OMDb**, **IMDb** datasets and **Wikidata**, and uses **Playwright** to collect platform charts.
+
 🌐 [https://csaf.go.ro/kapnowatch](https://csaf.go.ro/kapnowatch)
 
 ---
