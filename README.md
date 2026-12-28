@@ -105,7 +105,7 @@ Available after signing in:
 
 ### Everywhere you are
 
-KapnoWatch runs in the browser, on desktop and on mobile, where you can install it as an app. The interface is in Romanian. Without an account you see the public version, without personal lists and recommendations.
+KapnoWatch runs in the browser, on desktop and on mobile, where you can install it as an app. Without an account you see the public version, without personal lists and recommendations.
 
 ### Under the hood
 
